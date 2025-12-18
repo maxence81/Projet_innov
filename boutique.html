@@ -6,8 +6,10 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/futuristic.css">
 </head>
 <body class="bg-slate-950 text-white">
+    <div class="scanlines"></div>
 
     <nav class="fixed w-full z-50 glass-panel">
         <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
@@ -43,7 +45,7 @@
                 </div>
 
                 <div class="lg:w-1/2 flex flex-col justify-center">
-                    <h1 class="text-5xl font-bold mb-2">MedPet <span class="text-slate-500 font-light">MK-I</span></h1>
+                    <h1 class="text-5xl font-bold mb-2 hacker-text" data-value="MedPet MK-I">MedPet <span class="text-slate-500 font-light">MK-I</span></h1>
                     <p class="text-blue-400 text-sm font-bold tracking-widest uppercase mb-8">Kit de démarrage Hôpital</p>
 
                     <p class="text-slate-300 text-lg mb-8 leading-relaxed">
@@ -111,5 +113,6 @@
             setTimeout(() => m.style.display = 'none', 300);
         }
     </script>
+    <script src="js/futuristic.js"></script>
 </body>
 </html>
