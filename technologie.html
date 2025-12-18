@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <title>MedPet - Technologie</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-950 text-white">
+
+    <nav class="fixed w-full z-50 glass-panel">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <a href="index.html" class="font-bold text-2xl tracking-tighter">MED<span class="text-blue-500">PET</span></a>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="concept.html" class="nav-link">Concept</a>
+                <a href="technologie.html" class="nav-link active">Technologie</a>
+                <a href="hygiene.html" class="nav-link">Hygiène</a>
+                <a href="boutique.html" class="text-yellow-400 hover:text-yellow-300 transition font-bold">Boutique</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-32 pb-20">
+        
+        <section class="max-w-7xl mx-auto px-6 mb-20">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 text-center text-glow-blue" data-aos="zoom-in">BLUEPRINT <span class="text-blue-500">V1.0</span></h1>
+            
+            <div class="bento-grid mt-16 h-auto md:h-[600px]">
+                
+                <div class="bento-item col-span-12 md:col-span-8 row-span-2 glass-card relative group" data-aos="fade-right">
+                    <img src="circuit.png" class="absolute inset-0 w-full h-full object-cover opacity-40 group-hover:opacity-60 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-r from-slate-950 to-transparent"></div>
+                    <div class="relative z-10 p-8 h-full flex flex-col justify-end">
+                        <h3 class="text-3xl font-bold text-blue-400 mb-2">Cœur IoT ESP32</h3>
+                        <p class="text-slate-300 max-w-md">Micro-contrôleur double cœur assurant le traitement du signal en temps réel et la connectivité Bluetooth Low Energy (BLE) sécurisée.</p>
+                    </div>
+                </div>
+
+                <div class="bento-item col-span-12 md:col-span-4 glass-card p-6 flex flex-col justify-between" data-aos="fade-down" data-aos-delay="100">
+                    <div class="flex justify-between items-start">
+                        <i class="fa-solid fa-heart-pulse text-4xl text-red-500"></i>
+                        <span class="text-xs bg-red-500/20 text-red-400 px-2 py-1 rounded">Actif</span>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold">Capteurs PPG</h4>
+                        <p class="text-sm text-slate-400 mt-1">Photopléthysmographie de grade clinique pour la fréquence cardiaque.</p>
+                    </div>
+                </div>
+
+                <div class="bento-item col-span-12 md:col-span-4 glass-card p-6 flex flex-col justify-between" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex justify-between items-start">
+                        <i class="fa-solid fa-bolt text-4xl text-yellow-400"></i>
+                        <span class="text-xs bg-yellow-500/20 text-yellow-400 px-2 py-1 rounded">Qi Charge</span>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold">Induction</h4>
+                        <p class="text-sm text-slate-400 mt-1">Recharge sans fil scellée pour garantir l'étanchéité IP68.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-6 py-16 bg-blue-900/10 rounded-3xl border border-blue-500/10">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left">
+                <div data-aos="fade-right">
+                    <h2 class="text-3xl font-bold mb-4">Flux de Données Sécurisé</h2>
+                    <p class="text-slate-400 max-w-lg">Les données vitales ne sont jamais stockées dans le jouet. Elles sont cryptées et transmises instantanément à la tablette du personnel soignant.</p>
+                </div>
+                <div class="flex items-center gap-6 text-2xl text-slate-500" data-aos="fade-left">
+                    <i class="fa-solid fa-robot text-blue-500 animate-pulse"></i>
+                    <span class="text-sm">BLE 5.0</span>
+                    <i class="fa-solid fa-arrow-right-long text-slate-600"></i>
+                    <i class="fa-solid fa-tablet-screen-button text-white"></i>
+                    <i class="fa-solid fa-arrow-right-long text-slate-600"></i>
+                    <i class="fa-solid fa-cloud text-white"></i>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script> AOS.init(); </script>
+</body>
+</html>

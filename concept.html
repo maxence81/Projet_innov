@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <title>MedPet - Concept</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-950 text-white">
+
+    <nav class="fixed w-full z-50 glass-panel">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <a href="index.html" class="font-bold text-2xl tracking-tighter">MED<span class="text-blue-500">PET</span></a>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="concept.html" class="nav-link active">Concept</a>
+                <a href="technologie.html" class="nav-link">Technologie</a>
+                <a href="hygiene.html" class="nav-link">Hygiène</a>
+                <a href="boutique.html" class="text-yellow-400 hover:text-yellow-300 transition font-bold">Boutique</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-32 pb-20 overflow-hidden">
+        
+        <section class="relative max-w-7xl mx-auto px-6 mb-32">
+            <div class="absolute -top-20 -left-20 w-96 h-96 bg-blue-600/20 rounded-full blur-[100px]"></div>
+            
+            <div class="text-center max-w-4xl mx-auto" data-aos="fade-up">
+                <h1 class="text-5xl md:text-7xl font-bold mb-8 text-glow-blue">L'OBJET <br>TRANSITIONNEL 2.0</h1>
+                <p class="text-xl text-slate-300 leading-relaxed">
+                    Nous ne créons pas un jouet. Nous concevons une interface émotionnelle entre la vulnérabilité de l'enfant et la technicité du soin médical.
+                </p>
+            </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-6 mb-32">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="glass-card p-8 rounded-3xl" data-aos="fade-right">
+                    <h3 class="text-red-400 font-bold text-xl mb-4">// LE DÉFI ACTUEL</h3>
+                    <h2 class="text-4xl font-bold mb-6">L'Environnement Anxiogène</h2>
+                    <p class="text-slate-400 mb-6">
+                        Blouses blanches, bips incessants, outils froids. Le stress hospitalier augmente la perception de la douleur de 40% chez l'enfant de 3 à 6 ans.
+                    </p>
+                    <div class="flex gap-4">
+                        <div class="bg-red-500/10 p-4 rounded-xl border border-red-500/20 text-center flex-1">
+                            <div class="text-3xl font-bold text-red-500">85%</div>
+                            <div class="text-xs text-red-300 uppercase mt-1">Stress Pre-op</div>
+                        </div>
+                        <div class="bg-red-500/10 p-4 rounded-xl border border-red-500/20 text-center flex-1">
+                            <div class="text-3xl font-bold text-red-500">-30%</div>
+                            <div class="text-xs text-red-300 uppercase mt-1">Efficacité Soin</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative h-[400px] rounded-3xl overflow-hidden shadow-2xl border border-white/10" data-aos="fade-left">
+                    <img src="medpet_enfant.png" class="absolute inset-0 w-full h-full object-cover opacity-60 hover:opacity-100 transition duration-700 hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900 to-transparent"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold text-glow-yellow mb-4">La Théorie du "Gate Control"</h2>
+                <p class="text-slate-400">Saturer les sens pour bloquer la douleur.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass-card p-8 rounded-2xl hover:bg-white/5 transition" data-aos="zoom-in" data-aos-delay="100">
+                    <i class="fa-solid fa-hand-holding-heart text-4xl text-yellow-400 mb-6"></i>
+                    <h3 class="text-xl font-bold mb-3">Haptique</h3>
+                    <p class="text-slate-400 text-sm">Vibrations apaisantes synchronisées qui distraient le système nerveux lors des piqûres.</p>
+                </div>
+                <div class="glass-card p-8 rounded-2xl hover:bg-white/5 transition" data-aos="zoom-in" data-aos-delay="200">
+                    <i class="fa-solid fa-eye text-4xl text-blue-400 mb-6"></i>
+                    <h3 class="text-xl font-bold mb-3">Visuel</h3>
+                    <p class="text-slate-400 text-sm">Design non-menaçant (nouvelle mascotte) et signaux lumineux doux pour la respiration.</p>
+                </div>
+                <div class="glass-card p-8 rounded-2xl hover:bg-white/5 transition" data-aos="zoom-in" data-aos-delay="300">
+                    <i class="fa-solid fa-link text-4xl text-green-400 mb-6"></i>
+                    <h3 class="text-xl font-bold mb-3">Lien</h3>
+                    <p class="text-slate-400 text-sm">Création d'un lien de confiance immédiat, facilitant le travail du personnel soignant.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script> AOS.init(); </script>
+</body>
+</html>

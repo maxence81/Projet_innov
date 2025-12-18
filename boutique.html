@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <title>MedPet - Shop</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-950 text-white">
+
+    <nav class="fixed w-full z-50 glass-panel">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <a href="index.html" class="font-bold text-2xl tracking-tighter">MED<span class="text-blue-500">PET</span></a>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="concept.html" class="nav-link">Concept</a>
+                <a href="technologie.html" class="nav-link">Technologie</a>
+                <a href="hygiene.html" class="nav-link">Hygiène</a>
+                <a href="boutique.html" class="text-yellow-400 font-bold border-b-2 border-yellow-400">Boutique</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-32 pb-20 min-h-screen flex items-center">
+        <div class="max-w-7xl mx-auto px-6 w-full">
+            
+            <div class="flex flex-col lg:flex-row gap-16">
+                <div class="lg:w-1/2 relative group">
+                    <div class="absolute inset-0 bg-yellow-500/20 blur-[100px] rounded-full"></div>
+                    <div class="relative glass-card rounded-3xl overflow-hidden aspect-square border-yellow-500/20 group">
+                        <img id="productImage" src="boutique2.png" class="w-full h-full object-cover transition duration-700">
+                        <div class="absolute top-6 right-6 bg-yellow-500 text-black font-bold px-4 py-1 rounded-full text-sm">LIMITED EDITION</div>
+                        
+                        <!-- Navigation Arrows -->
+                        <button onclick="changeImage(-1)" class="absolute left-4 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/70 text-white p-3 rounded-full backdrop-blur-sm transition opacity-0 group-hover:opacity-100">
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+                        <button onclick="changeImage(1)" class="absolute right-4 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/70 text-white p-3 rounded-full backdrop-blur-sm transition opacity-0 group-hover:opacity-100">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="lg:w-1/2 flex flex-col justify-center">
+                    <h1 class="text-5xl font-bold mb-2">MedPet <span class="text-slate-500 font-light">MK-I</span></h1>
+                    <p class="text-blue-400 text-sm font-bold tracking-widest uppercase mb-8">Kit de démarrage Hôpital</p>
+
+                    <p class="text-slate-300 text-lg mb-8 leading-relaxed">
+                        Le compagnon ultime pour vos services pédiatriques. Nouvelle mascotte propriétaire, capteurs calibrés et 2 peaux interchangeables incluses.
+                    </p>
+
+                    <div class="flex items-end gap-4 mb-8">
+                        <span class="text-5xl font-bold text-white">249€</span>
+                        <span class="text-xl text-slate-500 line-through mb-2">350€</span>
+                    </div>
+
+                    <button onclick="openModal()" class="w-full btn-neon btn-neon-yellow py-6 rounded-xl font-bold text-xl uppercase tracking-widest mb-6">
+                        Précommander l'accès
+                    </button>
+
+                    <div class="grid grid-cols-2 gap-4 text-sm text-slate-500">
+                        <div class="flex items-center gap-2"><i class="fa-solid fa-box text-blue-500"></i> Livraison Février 2026</div>
+                        <div class="flex items-center gap-2"><i class="fa-solid fa-shield text-green-500"></i> Garantie 2 ans</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <div id="modal" class="fixed inset-0 bg-black/80 backdrop-blur-md z-[100] hidden items-center justify-center opacity-0 transition-opacity duration-300">
+        <div class="glass-card p-10 rounded-3xl max-w-md w-full text-center border border-yellow-500/30">
+            <i class="fa-solid fa-check-circle text-6xl text-green-400 mb-6"></i>
+            <h2 class="text-2xl font-bold text-white mb-2">Ordre Confirmé</h2>
+            <p class="text-slate-400 mb-8">Simulation réussie. Bienvenue dans le futur du soin.</p>
+            <button onclick="closeModal()" class="btn-neon py-3 px-8 rounded-lg w-full">Fermer</button>
+        </div>
+    </div>
+
+    <script>
+        const images = [
+            'boutique2.png',
+            'boutique3.png',
+            'boutique4.png',
+            'boutique5.png',
+            'boutique6.png'
+        ];
+        let currentImageIndex = 0;
+        const productImage = document.getElementById('productImage');
+
+        function changeImage(direction) {
+            currentImageIndex += direction;
+            if (currentImageIndex >= images.length) {
+                currentImageIndex = 0;
+            } else if (currentImageIndex < 0) {
+                currentImageIndex = images.length - 1;
+            }
+            productImage.src = images[currentImageIndex];
+        }
+
+        function openModal() {
+            const m = document.getElementById('modal');
+            m.classList.remove('hidden', 'flex');
+            m.style.display = 'flex';
+            setTimeout(() => m.classList.remove('opacity-0'), 10);
+        }
+        function closeModal() {
+            const m = document.getElementById('modal');
+            m.classList.add('opacity-0');
+            setTimeout(() => m.style.display = 'none', 300);
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <title>MedPet - Hygiène</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-950 text-white">
+
+    <nav class="fixed w-full z-50 glass-panel">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <a href="index.html" class="font-bold text-2xl tracking-tighter">MED<span class="text-blue-500">PET</span></a>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="concept.html" class="nav-link">Concept</a>
+                <a href="technologie.html" class="nav-link">Technologie</a>
+                <a href="hygiene.html" class="nav-link active">Hygiène</a>
+                <a href="boutique.html" class="text-yellow-400 hover:text-yellow-300 transition font-bold">Boutique</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-32 pb-20">
+        
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-16 mb-20">
+                <div class="md:w-1/2" data-aos="fade-right">
+                    <div class="inline-block border border-green-500/50 bg-green-500/10 text-green-400 px-4 py-1 rounded-full text-sm font-bold mb-6">PROTOCOLE ISO-13485</div>
+                    <h1 class="text-5xl font-bold mb-6 text-white">Zéro Compromis<br>sur le Risque Infectieux.</h1>
+                    <p class="text-lg text-slate-400 leading-relaxed">
+                        MedPet a été conçu par ingénierie inverse à partir des protocoles de stérilisation hospitaliers. Contrairement aux peluches classiques, il est modulaire.
+                    </p>
+                </div>
+                <div class="md:w-1/2 relative" data-aos="zoom-in">
+                    <div class="absolute inset-0 bg-green-500/20 blur-[80px] rounded-full"></div>
+                    <img src="https://images.unsplash.com/photo-1584634731339-252c581abfc5?auto=format&fit=crop&q=80&w=800" class="relative z-10 rounded-2xl border border-white/10 shadow-2xl glass-card">
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 mt-20">
+                <div class="glass-card p-8 rounded-2xl border-t-2 border-green-500" data-aos="fade-up" data-aos-delay="0">
+                    <div class="text-6xl font-black text-white/10 mb-4">01</div>
+                    <h3 class="text-2xl font-bold text-green-400 mb-2">Séparation</h3>
+                    <p class="text-slate-400">Le cœur électronique (Core) se sépare instantanément de l'enveloppe textile (Skin) via un système sécurisé.</p>
+                </div>
+                <div class="glass-card p-8 rounded-2xl border-t-2 border-green-500" data-aos="fade-up" data-aos-delay="150">
+                    <div class="text-6xl font-black text-white/10 mb-4">02</div>
+                    <h3 class="text-2xl font-bold text-green-400 mb-2">Lavage Industriel</h3>
+                    <p class="text-slate-400">La "Skin" textile est compatible avec les cycles de blanchisserie hospitalière à 60°C/90°C.</p>
+                </div>
+                <div class="glass-card p-8 rounded-2xl border-t-2 border-green-500" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-6xl font-black text-white/10 mb-4">03</div>
+                    <h3 class="text-2xl font-bold text-green-400 mb-2">Désinfection</h3>
+                    <p class="text-slate-400">Le "Core" IP68 (étanche) est nettoyé par essuyage avec des lingettes désinfectantes standard (Anios).</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+    
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script> AOS.init(); </script>
+</body>
+</html>
